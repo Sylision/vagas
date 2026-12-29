@@ -13,7 +13,7 @@ Anunciar é grátis, sem limite mensal e sem taxa se você contratar.
 
 ## Está mudando de carreira ou busca a primeira vaga?
 
-Conheça o [Syli](https://www.sylision.com): o currículo que responde ao recrutador por você.
+Conheça o [Syli](https://www.sylision.com): o agente de IA que responde ao recrutador por você, 24 horas por dia.
 
 ## Como filtrar as vagas
 
