@@ -11,9 +11,9 @@ Anunciar é grátis, sem limite mensal e sem taxa se você contratar.
 - [Anunciar vaga](https://hunting.sylision.com)
 - [Anunciar e buscar talentos pelo ChatGPT ou pelo Claude](https://www.sylision.com/conector)
 
-## Está mudando de carreira ou busca a primeira vaga?
+## Está migrando ou iniciando na carreira?
 
-Conheça o [Syli](https://www.sylision.com): o agente de IA que responde ao recrutador por você, 24 horas por dia.
+Conheça o [Syli](https://www.sylision.com): o agente de IA de quem está migrando ou iniciando na carreira. Ele conhece a sua história e responde ao recrutador por você, 24 horas por dia, enquanto os outros candidatos esperam ser chamados para explicar.
 
 ## Como filtrar as vagas
 
